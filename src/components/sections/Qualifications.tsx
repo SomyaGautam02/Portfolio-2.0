@@ -2,10 +2,12 @@
 
 import { useState } from "react";
 import { BentoCard } from "@/components/ui/bento-card";
+import { useResume } from "@/context/ResumeContext";
 import { siteConfig } from "@/config/site";
 import { Icons } from "@/components/icons";
 
 export function Qualifications() {
+  const resume = useResume();
   const [isPreviewOpen, setIsPreviewOpen] = useState(false);
 
   return (
@@ -21,7 +23,7 @@ export function Qualifications() {
         </p>
         <div className="flex flex-col gap-3 mt-auto">
           <a
-            href={siteConfig.cvLink}
+            href={resume.cvLink}
             download
             className="flex items-center gap-2 justify-center w-full py-2.5 px-4 bg-foreground/10 hover:bg-foreground/20 text-foreground rounded-lg border border-border transition-all text-sm font-medium backdrop-blur-sm shadow-sm"
           >
@@ -101,7 +103,7 @@ export function Qualifications() {
               
               <div className="flex items-center gap-2">
                 <a
-                  href={siteConfig.cvLink}
+                  href={resume.cvLink}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hidden md:flex items-center gap-2 py-2 px-4 text-xs font-bold text-foreground/60 hover:text-white hover:bg-white/10 rounded-xl transition-all border border-transparent hover:border-white/10"
@@ -109,8 +111,8 @@ export function Qualifications() {
                   <Icons.externalLink className="w-4 h-4" /> Open Original
                 </a>
                 <a
-                  href={siteConfig.cvLink}
-                  download={siteConfig.cvLink.startsWith('/') ? "Somya_Gautam_Resume.pdf" : undefined}
+                  href={resume.cvLink}
+                  download={resume.cvLink.startsWith('/') ? "Somya_Gautam_Resume.pdf" : undefined}
                   className="flex items-center gap-2 py-2 px-4 text-xs font-bold bg-white text-black hover:bg-white/90 rounded-xl transition-all shadow-lg"
                 >
                   <Icons.download className="w-4 h-4" /> Download
@@ -128,7 +130,7 @@ export function Qualifications() {
             {/* Iframe Area */}
             <div className="flex-grow w-full bg-black/40 relative">
               <iframe 
-                src={siteConfig.cvLink.includes('drive.google.com') ? siteConfig.cvLink.replace('/view', '/preview') : siteConfig.cvLink} 
+                src={resume.cvLink.includes('drive.google.com') ? resume.cvLink.replace('/view', '/preview') : resume.cvLink} 
                 className="absolute inset-0 w-full h-full border-none opacity-0 animate-in fade-in duration-1000 fill-mode-forwards"
                 title="Resume Preview"
                 onLoad={(e) => {
@@ -141,7 +143,7 @@ export function Qualifications() {
                 <div className="w-12 h-12 border-2 border-white/10 border-t-white/60 rounded-full animate-spin mb-6" />
                 <Icons.fileText className="w-16 h-16 text-foreground/5 mb-4" />
                 <p className="text-foreground/30 text-sm font-medium">
-                  {siteConfig.cvLink === "/resume.pdf" 
+                  {resume.cvLink === "/resume.pdf" 
                     ? "Place your 'resume.pdf' in the public folder to activate this preview." 
                     : "Connecting to secure document server..."}
                 </p>

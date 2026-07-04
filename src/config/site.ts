@@ -8,7 +8,7 @@ export const siteConfig = {
   about: {
     status: "Open to Opportunities",
     headline: "Frontend Specialist | JavaScript | React JS | React Native",
-    description: "I build scalable, high-performance web and mobile applications. Currently engineering SaaS solutions at FUDR.",
+    description: "I craft <strong class=\"text-foreground font-semibold\">premium web & mobile apps</strong>, shaping impactful features with a strong focus on high-fidelity <strong class=\"text-foreground font-semibold\">UI/UX</strong>. Currently engineering user-centric digital experiences at <strong class=\"text-foreground font-semibold\">FUDR</strong>.",
     whatIDo: [
       { title: "Full Stack Development:", desc: "Specialized in the MERN stack, taking products from concept to production." },
       { title: "Mobile Architecture:", desc: "Building white-label mobile applications for enterprise clients." },
@@ -43,6 +43,7 @@ export const siteConfig = {
   arsenal: {
     languages: [
       { name: "JavaScript", icon: "fileCode" },
+      { name: "TypeScript", icon: "typescript" },
       { name: "React.js", icon: "react" },
       { name: "React Native", icon: "smartphone" },
       { name: "Node.js", icon: "server" },

@@ -1,9 +1,11 @@
+"use client";
+
 import { BentoCard } from "@/components/ui/bento-card";
-import { siteConfig } from "@/config/site";
+import { useResume } from "@/context/ResumeContext";
 import { Icons } from "@/components/icons";
 
 export function Arsenal() {
-  const { arsenal } = siteConfig;
+  const { arsenal } = useResume();
 
   return (
     <div className="flex flex-col gap-6">

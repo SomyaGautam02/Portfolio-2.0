@@ -1,0 +1,87 @@
+{
+  "cvLink": "/resume.pdf",
+  "arsenal": {
+    "languages": [
+      {
+        "name": "JavaScript",
+        "icon": "fileCode"
+      },
+      {
+        "name": "TypeScript",
+        "icon": "typescript"
+      },
+      {
+        "name": "React.js",
+        "icon": "react"
+      },
+      {
+        "name": "React Native",
+        "icon": "smartphone"
+      },
+      {
+        "name": "Node.js",
+        "icon": "server"
+      },
+      {
+        "name": "HTML5",
+        "icon": "code"
+      },
+      {
+        "name": "CSS3",
+        "icon": "paintbrush"
+      },
+      {
+        "name": "Python",
+        "icon": "terminal"
+      },
+      {
+        "name": "C++",
+        "icon": "database"
+      }
+    ],
+    "ecosystem": [
+      {
+        "name": "GitHub",
+        "icon": "github"
+      },
+      {
+        "name": "Postman",
+        "icon": "send"
+      },
+      {
+        "name": "VS Code",
+        "icon": "monitor"
+      },
+      {
+        "name": "Expo",
+        "icon": "box"
+      },
+      {
+        "name": "Canva",
+        "icon": "penTool"
+      }
+    ],
+    "methodology": [
+      {
+        "name": "Agile",
+        "icon": "activity"
+      },
+      {
+        "name": "JIRA",
+        "icon": "kanban"
+      },
+      {
+        "name": "Product",
+        "icon": "target"
+      },
+      {
+        "name": "UI/UX",
+        "icon": "penTool"
+      },
+      {
+        "name": "AI Dev",
+        "icon": "bot"
+      }
+    ]
+  }
+}

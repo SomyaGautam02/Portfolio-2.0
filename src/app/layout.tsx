@@ -8,6 +8,7 @@ export const metadata: Metadata = {
 };
 
 import { SmoothScroll } from "@/components/ui/SmoothScroll";
+import { ResumeProvider } from "@/context/ResumeContext";
 
 export default function RootLayout({
   children,
@@ -18,9 +19,11 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body className="antialiased min-h-screen">
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false}>
-          <SmoothScroll>
-            {children}
-          </SmoothScroll>
+          <ResumeProvider>
+            <SmoothScroll>
+              {children}
+            </SmoothScroll>
+          </ResumeProvider>
         </ThemeProvider>
       </body>
     </html>
